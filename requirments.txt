@@ -1,0 +1,11 @@
+# Core dependencies
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+scikit-learn==1.5.1
+
+# Optional: for HOG features (main.py with mnist/cifar binary HOG tasks)
+scikit-image==0.24.0
+
+# Optional: for loading MNIST/CIFAR10 in main.py
+tensorflow==2.16.1

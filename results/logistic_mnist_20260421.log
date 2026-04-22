@@ -1,0 +1,40 @@
+time: 2026-04-21T21:12:34
+algo: logistic
+data: mnist
+process: train_test
+model_path: models\logistic_mnist_20260421.pkl
+
+[params]
+{
+  "algo": "logistic",
+  "data": "mnist",
+  "process": "train_test",
+  "train_path": null,
+  "test_path": null,
+  "target_col": null,
+  "method": "ls",
+  "lr": 0.02,
+  "batch_size": 32,
+  "test_size": 0.2,
+  "seed": 42,
+  "k": 5,
+  "k_min": 3,
+  "k_max": 10,
+  "fast_knn": false,
+  "class_a": 0,
+  "class_b": 1,
+  "kernel": "rbf",
+  "c": 1.0,
+  "gamma": "scale",
+  "max_train": 3000,
+  "max_test": 1000,
+  "results_dir": "results"
+}
+
+[result]
+{
+  "task": "mnist_binary_hog_logistic_0_vs_1",
+  "sklearn_test_accuracy": 1.0,
+  "manual_test_accuracy": 1.0,
+  "n_test": 1000
+}
